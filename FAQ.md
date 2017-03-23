@@ -6,7 +6,7 @@ Port mapping software has a different goal; it focuses on what network services 
 
 ## Is lift legal? 
 
-Do guns kill people? No. People do. This is a tool and as such is not a weapon. 
+Do knives kill people? No. People with knives do. This is a tool. Wield accordingly.
 
 ## What does Low Impact mean?
 
