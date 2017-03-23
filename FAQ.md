@@ -8,6 +8,6 @@ Port mapping software has a different goal; it focuses on what network services 
 
 Do guns kill people? No. People do. This is a tool and as such is not a weapon. 
 
-##What does Low Impact mean?
+## What does Low Impact mean?
 
 Low Impact could also mean low interaction. The goal of this was to be a quick and quiet way to identify devices without the devices knowing. Originally, lift used only default ssl certs to detect devices, which is the lowest possible interaction. Due the way LIFT is written, detection via SSL will not generate a log entry in most cases. How? It does this by opening an SSL/TLS socket connection, negotiating the cert and disconnecting. If this yields no results, it will do a get request to port 443. If that fails then a get to port 80. The goal is to not be noisy. Also, some IoT devices do not respond well to Nmap and topple over if heavily port scanned. 
