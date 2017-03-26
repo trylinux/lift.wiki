@@ -10,7 +10,7 @@ Here's a list of our frequently asked questions and a glossary of terms that are
   - [low impact](#low-impact)
   - [quiet](#quiet)
   - [devices topple over](#devices-topple-over)
-  - [device know](#devices-know)
+  - [devices know](#devices-know)
 
 ## Questions
 
