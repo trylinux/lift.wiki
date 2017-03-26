@@ -1,4 +1,4 @@
-Here's a list of our frequently asked questions and a complete glossary of terms that are commonly mentioned in the lift documentation.
+Here's a list of our frequently asked questions and a glossary of terms that are commonly mentioned in the lift documentation.
 
 ## Table of Contents
 
