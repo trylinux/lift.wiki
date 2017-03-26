@@ -1,4 +1,18 @@
-Welcome to the FAQ page!
+Here's a list of our frequently asked questions and a complete glossary of terms that are commonly mentioned in the lift documentation.
+
+## Table of Contents
+
+- [Questions](#Questions)
+  - [How is lift different from nmap fingerprinting?](#how-is-lift-different-from-nmap-fingerprinting)
+  - [Is lift legal?](#is-lift-legal)
+  - [How fast is the lift tool? ](#how-fast-is-the-lift-tool)
+- [Glossary](#glossary)
+  - [low impact](#low-impact)
+  - [quiet](#quiet)
+  - [devices topple over](#devices-topple-over)
+  - [device know](#devices-know)
+
+## Questions
 
 #### How is lift different from nmap fingerprinting?
 Port mapping software, like [nmap](https://nmap.org/), tries to answer two questions: 
@@ -19,7 +33,7 @@ Do knives kill people? No. People with knives do. This is a tool. Wield accordin
 #### low impact
 Low impact could also mean low interaction. The goal of this was to be a quick and quiet way to identify devices without the devices knowing. Originally, lift used only default ssl certs to detect devices, which is the lowest possible interaction. Due the way lift is written, detection via SSL will not generate a log entry in most cases. How? It does this by opening an SSL/TLS socket connection, negotiating the cert and disconnecting. If this yields no results, it will do a get request to port 443. If that fails then a get to port 80. The goal is to not be noisy. Also, some IoT devices do not respond well to nmap and topple over if heavily port scanned. 
 
-#### quiet/noisy 
+#### quiet
 Stay tuned.
 
 #### devices topple over
