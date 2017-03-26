@@ -6,7 +6,7 @@ Port mapping software, like [nmap](https://nmap.org/), tries to answer two quest
 2. From which ports can these services be accessed?
 
 
-Port mapping software is driven by service discovery, and identification is often a secondary or tertiary goal. Lift assumes that services are running on whichever port you specify, and focuses exclusively on the identification of the device. That said, *LIFT IS NOT A REPLACEMENT FOR PORT MAPPING SOFTWARE*. Lift is not a swiss army knife, but rather a single tool with a defined scope, much like a hammer or screwdriver.  A complete toolbox contains [masscan](http://tools.kali.org/information-gathering/masscan) for massive scans, nmap for service enumeration and port mapping, and lift for identification. 
+Port mapping software is driven by service discovery, and identification is often a secondary or tertiary goal. Lift assumes that services are running on whichever port you specify, and focuses exclusively on the identification of the device. *LIFT IS NOT A REPLACEMENT FOR PORT MAPPING SOFTWARE*. Lift is not a swiss army knife, but rather a single tool with a defined scope, much like a hammer or screwdriver.  A complete toolbox contains [masscan](http://tools.kali.org/information-gathering/masscan) for massive scans, nmap for service enumeration and port mapping, and lift for identification. 
 
 #### Is lift legal? 
 Do knives kill people? No. People with knives do. This is a tool. Wield accordingly.
