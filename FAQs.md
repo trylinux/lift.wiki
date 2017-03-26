@@ -27,9 +27,9 @@ Below is an example of a device toppling over from NMAP scans.
 >Force 10 S55 series suffered from a fun little bug.
 >
 >Severity: S2 
->Synopsis: System may report spurious memory allocation failure errors when NMAP port scanner utilities are executed >against the switch. Release Notes: System may incorrectly report memory allocation failure errors when NMAP port scanner >utilities are executed against the switch. Workaround: None.
+>Synopsis: System may report spurious memory allocation failure errors when NMAP port scanner utilities are executed >against the switch. Release Notes: System may incorrectly report memory allocation failure errors when NMAP port scanner  utilities are executed against the switch. Workaround: None.
 >
->The memory allocation errors were actually because running a standard port scan would cause the service running on port >47123 (process was called sysd) to get stuck and use 99% of the CPU. I had to do rolling reboots of 64 switches in one >night. Three never came back up. 
+>The memory allocation errors were actually because running a standard port scan would cause the service running on port  47123 (process was called sysd) to get stuck and use 99% of the CPU. I had to do rolling reboots of 64 switches in one  night. Three never came back up. 
 
 #### devices know
 Stay tuned for an example of a log file on a device that is being scanned by nmap. 
